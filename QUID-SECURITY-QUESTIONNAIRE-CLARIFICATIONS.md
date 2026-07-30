@@ -79,40 +79,53 @@ contradict each other.
 
 ---
 
-## 2. Device security — the "No" is a form-filling error
+## 2. Device security — the "No" is correct; column three is the error
 
-### What the document actually contains
-
-The questionnaire uses a three-column layout: question | `Yes /No` template | our answer. On this
-row the template column was edited down to `No` while the substantive answer sits in column three:
+### What the document contains
 
 | Question | Col 2 | Col 3 |
 |---|---|---|
 | Does your organization have a standard device security configuration? (login password, anti-malware, disk encryption, etc.) | `No` | `Yes — full disk encryption, screen lock, antivirus` |
 
-Compare rows where the template was left intact (`Yes /No`) — e.g. the SSO/SAML row. The `No` here
-is a leftover from deleting the wrong half of `Yes /No`, not a considered answer.
+### Which is accurate: **No**
 
-### Which is accurate: **Yes**
+Confirmed by Edd (30 July 2026): our sales personnel are **independent contractors working on their
+own equipment**. Martal does not own or issue those machines, so we have no legal basis to mandate or
+audit disk encryption, antivirus, or endpoint configuration on them. We could not enforce a standard
+device build if we tried.
 
-Independently corroborated twice in our TransferMate due-diligence response (v12.0, June 2026):
+The **`No` in column two is the correct answer.** The column-three note claiming full disk
+encryption, screen lock, and antivirus **overstates what we control and must be struck** from the
+reissued form.
 
-- **#10** — "Antivirus with real-time scanning is installed on all workstations and laptops, kept up
-  to date automatically."
-- **#11** — "Staff laptops are managed by the IT department with full-disk encryption and enforced
-  screen lock policies."
+What we do enforce is the access layer, which is where our actual control sits.
 
 ### Recommended reply
 
-> Apologies — that's a transcription error on our form. The correct answer is **Yes**. Company
-> devices are configured with full disk encryption, enforced screen lock, login passwords, and
-> antivirus with real-time scanning, managed by our IT department. We'll reissue the questionnaire
-> with the corrected value.
+> The "No" is accurate, and the note beside it overstates our position — we're correcting that on the
+> reissued form.
+>
+> Our sales personnel are independent contractors who work on their own equipment. We do not own or
+> issue those devices, so we have no legal standing to mandate or audit endpoint configuration such
+> as disk encryption or antivirus on them. Rather than claim a device baseline we cannot enforce, we
+> place our controls at the access and data layer:
+>
+> - Individual named accounts for every user. No shared or generic logins.
+> - MFA enforced on all business systems.
+> - Role-based access, scoped to the minimum needed for the engagement.
+> - Session timeouts and account lockout after repeated failed attempts.
+> - Immediate access revocation on contract end or role change, managed by IT.
+> - All client and prospect data resides in cloud platforms, not on local devices. Contractors work
+>   in-platform rather than holding local copies.
+> - Every contractor signs an NDA and confidentiality agreement covering data handling obligations.
+>
+> If a device-level baseline is a hard requirement for this engagement, we're open to discussing a
+> company-issued managed-device arrangement for the personnel assigned to your account, priced
+> accordingly.
 
-**Scope this honestly.** We should say controls are "configured and enforced by IT" — not claim a
-formally documented and audited hardening baseline. We have no named MDM product, no written device
-hardening standard, and we answered "No" to a formal security awareness program. If Quid asks for
-the device policy document or an MDM compliance report, we do not currently have one to produce.
+**[CONFIRM]** whether any Martal-owned machines exist at all (e.g. for the IT or ops function). If
+some do, the answer becomes "No for contractor equipment, which is the majority of our personnel;
+company-owned devices are configured with X." Do not broaden it beyond what Vitalii can evidence.
 
 ---
 
@@ -183,16 +196,23 @@ Quid is clearly reading carefully — they caught both the PII scoping and the d
 contradiction. These answers conflict with what we've told other clients in the same period, and are
 worth resolving before they are found:
 
+**Important caveat on the TransferMate document.** The contractor-device finding above shows the
+TransferMate due-diligence response overstates our posture in at least one place, so it cannot be
+treated as ground truth. Where it conflicts with the Quid form, verify against reality rather than
+assuming the more favourable answer is the correct one.
+
 | Quid questionnaire (Jul 2026) | TransferMate DD (Jun 2026) | Issue |
 |---|---|---|
-| Background verification of candidates/contractors: **No** | #3: "All staff go through employment history and criminal background checks before starting" | Direct contradiction. We also hold a **Background Check Policy (Oct 2025)**. The "No" appears simply wrong. |
-| Personnel sign acceptable use policies: **No** | #3: everyone signs "an NDA, employment agreement, privacy agreement, acceptable use policy, and code of conduct on day one" | Direct contradiction. |
-| Formal security awareness program: **No** | #3: "Security responsibilities are covered during induction by the IT department. Staff receive updates whenever policies or tools change." | Understates what we do. Defensible as "no formal training program; induction coverage only." |
+| Standard device security configuration: **No** | #10/#11: "Antivirus ... installed on all workstations and laptops"; "Staff laptops are managed by the IT department with full-disk encryption and enforced screen lock policies" | **TransferMate is wrong.** Contractors own their equipment; IT does not manage those laptops. This answer was given to TransferMate a month ago and should be corrected with them too. |
+| Background verification of candidates/contractors: **No** | #3: "All staff go through employment history and criminal background checks before starting" | Contradiction. We hold a **Background Check Policy (Oct 2025)**, so the policy exists. **[CONFIRM]** whether checks are actually run on contractors in practice before correcting either answer. |
+| Personnel sign acceptable use policies: **No** | #3: everyone signs "an NDA, employment agreement, privacy agreement, acceptable use policy, and code of conduct on day one" | Contradiction. NDAs are confirmed elsewhere. **[CONFIRM]** whether a separate AUP is genuinely in the contractor onboarding pack. |
+| Formal security awareness program: **No** | #3: "Security responsibilities are covered during induction by the IT department." | Quid's "No" is the safer answer. Defensible as "no formal training program; induction coverage only." |
 | Breach in past 3 years: **No** | #15: "No security breaches in the past 5 years" | Consistent. No action. |
 
-Recommendation: correct the background-check and acceptable-use answers in the same reissued
-questionnaire as the device-security fix. Three corrections landing together reads as diligence;
-three corrections extracted one at a time reads as unreliability.
+Recommendation: have Vitalii verify each of these against what actually happens at contractor
+onboarding before anything is reissued. The device-security row shows the risk runs in both
+directions — the goal is one accurate reissued form, not the most favourable set of answers we can
+assemble from prior documents.
 
 ---
 
