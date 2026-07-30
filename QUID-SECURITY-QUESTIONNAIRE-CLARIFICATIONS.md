@@ -46,30 +46,37 @@ Our **UK GDPR Compliance Policy (June 2025), §2.2–2.3** states that the data 
 
 ### Platforms this data passes through
 
-Evidenced from our own records. **This list must be confirmed as current and complete by Vitalii
-before it goes to Quid** — an incomplete subprocessor list in a signed questionnaire is a worse
-problem than a long one.
+Corrected by Edd, 30 July 2026. An earlier draft of this list was assembled from Drive artifacts and
+was wrong: it named Apollo, Instantly, Clay, Clearbit, Clearout, n8n, and Pipedrive as touching
+client campaign data. **Landbase is the platform of record for campaign execution** and covers
+contact data, sequencing, enrichment, email validation, workflow automation, and outreach call
+recording. Do not send the earlier list.
 
 | Function | Platform | Hosting / region |
 |---|---|---|
+| Campaign execution: contact data, sequencing, enrichment, email validation, workflow automation | **Landbase** | **[CONFIRM]** |
 | Email, files, collaboration | Google Workspace | EU (Ireland, Netherlands) / US |
 | Outreach mailboxes | Google Workspace, Microsoft 365 | EU / US |
-| CRM | Pipedrive | EU |
-| Contact data + sequencing | Apollo (signed GTM order form) | US |
-| Email sequencing | Instantly | US |
 | SMTP / delivery | Mailgun | EU / US |
 | Mailbox warmup / deliverability | Warmy | US |
-| AI GTM platform | Landbase | US |
-| Enrichment | Clay, Clearbit | US |
-| Email validation | Clearout | US |
-| Workflow automation | n8n | **[CONFIRM]** self-hosted vs cloud, and region |
+| Call recording — platform / outreach calls | Landbase | **[CONFIRM]** |
+| Call recording — weekly client meetings | Fireflies | US |
 | Internal comms | Slack | US |
-| Call recording / notes | Fireflies | US |
+
+**Our CRM is internal and does not touch client campaign data.** It is not a subprocessor for this
+engagement and should not appear in the answer to Quid.
 
 Per our TransferMate due-diligence response (#6, June 2026): data resides primarily in the **EU
 (Ireland, Netherlands) and the US** depending on platform; backups stay within the same cloud
 provider regions; nothing is stored on-premises. Encryption: **TLS 1.2/1.3** in transit, **AES-256**
 at rest.
+
+**[CONFIRM] — Landbase is now the answer's load-bearing dependency.** Because it handles the large
+majority of prospect data processing, Quid's diligence will concentrate there. Before sending,
+confirm: hosting region(s), whether a DPA is in place between Martal and Landbase, and whether
+Landbase holds SOC 2 or ISO 27001. I have no verified evidence of any of these, so none of it should
+be asserted. If Landbase is uncertified, expect Quid to ask us to flow down contractual commitments
+we cannot independently guarantee.
 
 **[CONFIRM] — legal characterisation.** Whether Martal is processor, independent controller, or
 joint controller differs between (a) target lists Quid supplies to us and (b) prospect data we
