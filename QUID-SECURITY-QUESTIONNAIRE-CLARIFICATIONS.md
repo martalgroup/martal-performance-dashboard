@@ -71,12 +71,31 @@ Per our TransferMate due-diligence response (#6, June 2026): data resides primar
 provider regions; nothing is stored on-premises. Encryption: **TLS 1.2/1.3** in transit, **AES-256**
 at rest.
 
-**[CONFIRM] — Landbase is now the answer's load-bearing dependency.** Because it handles the large
-majority of prospect data processing, Quid's diligence will concentrate there. Before sending,
-confirm: hosting region(s), whether a DPA is in place between Martal and Landbase, and whether
-Landbase holds SOC 2 or ISO 27001. I have no verified evidence of any of these, so none of it should
-be asserted. If Landbase is uncertified, expect Quid to ask us to flow down contractual commitments
-we cannot independently guarantee.
+**Landbase status, per Steven Steffen, 31 July 2026:**
+
+- **SOC 2 Type II, Security category only**, examination period January to March 2026. Available
+  under NDA with a bridge letter for the period since. Availability was not in scope.
+- **Hosting region: [Steven to supply].** Do not infer it.
+- **No DPA in place between Martal and Landbase.** Being worked in parallel.
+
+### DPA flow-down — a live contractual risk, not a paperwork detail
+
+Our draft answer offers that we are "ready to execute a DPA." Steven's warning is that executing a
+DPA with Quid puts Martal on the hook to **flow equivalent terms down to subprocessors**, and
+Landbase is one of those. There is currently no paper between Martal and Landbase to flow anything
+down to.
+
+Two actions, both before signature rather than after:
+
+1. **Landbase paper.** A Martal–Landbase DPA needs to exist, or the Quid DPA creates an obligation we
+   are in breach of on day one.
+2. **Noam to review existing DPAs.** Steven flags that our current client DPAs may already commit us
+   to subprocessor flow-down terms we have not been meeting. That exposure predates Quid and is
+   worth knowing about independently of this deal.
+
+Related: the TransferMate due-diligence response (#17, June 2026) states "**DPAs are in place with
+every vendor processing personal data.**" With no Landbase DPA, that statement was not accurate when
+made. Add it to the list of items needing correction.
 
 **[CONFIRM] — legal characterisation.** Whether Martal is processor, independent controller, or
 joint controller differs between (a) target lists Quid supplies to us and (b) prospect data we
@@ -164,36 +183,55 @@ cadence. I found **no DR test records**. The TransferMate response says only tha
 DR plan we cannot evidence is the single highest-risk item in this exchange — it converts a
 documentation gap into a misrepresentation.
 
-### Recommended reply — option A (accurate today, preferred)
+### Steven Steffen's position (Landbase, Head Engineer / owns SOC 2 and compliance), 31 July 2026
 
-> To be straightforward: we have a documented Business Continuity and Disaster Recovery plan, but we
-> have not previously committed to formal RTO/RPO targets, and we'd rather tell you that than quote
-> numbers we can't stand behind.
+This supersedes the numeric draft that previously sat here. Steven's three points:
+
+1. **No attested RTO/RPO exists.** The Landbase SOC 2 covers the **Security** category only.
+   Availability was **not in scope**, so there is no audited recovery objective to hand over.
+   Anything he provides would be an engineering estimate, and an estimate should not live in a signed
+   diligence document.
+2. **The vendor cutover sentence must be cut.** "Cutting over to a pre-evaluated secondary vendor"
+   reads as campaign execution moving off Landbase within 4 to 8 business hours. That is not true,
+   and it contradicts the same paragraph's 24 to 48 hours just to restore campaign state. Given the
+   corporate relationship between Martal and Landbase, a swap-out claim should not go to Quid at all.
+3. **No Landbase DPA yet**, being worked in parallel. See the DPA note below.
+
+**Any RTO/RPO figure is therefore withdrawn.** Do not send 4–8 hours, 24–48 hours, or ≤24 hours.
+Those were my inference from architecture, and Steven, who owns the audit, says they are not
+supportable.
+
+### Recommended reply
+
+> On business continuity: we want to be precise rather than give you a number that looks firmer than
+> it is.
 >
-> In practice our recovery profile is inherited from our platform vendors, as we run no on-premises
-> or self-hosted production infrastructure:
+> Our campaign execution platform, Landbase, holds a **SOC 2 Type II** report covering the
+> **Security** trust services category for the period **January to March 2026**. The Availability
+> category was not in scope for that examination, so there is no attested Recovery Time Objective or
+> Recovery Point Objective we can provide. We would rather tell you that plainly than hand over an
+> engineering estimate in a diligence document.
 >
-> - **RPO — effectively ≤ 24 hours, and near-zero for our primary systems.** Google Workspace and
->   our CRM replicate continuously; other SaaS platforms back up automatically on a continuous or
->   daily basis. IT also takes periodic manual exports of critical data to secure cloud storage as a
->   secondary safeguard.
-> - **RTO — 4–8 business hours** to restore outreach and campaign operations (re-provisioning access
->   and, where needed, cutting over to a pre-evaluated secondary vendor per our Third Party
->   Management Policy, which requires every vendor to carry a graded redundancy plan with a
->   replacement vendor already assessed). **24–48 hours** worst case for full restoration of
->   campaign state and historical reporting.
+> What we can share:
 >
-> We are documenting these as formal targets in the next revision of the BCDR plan and are happy to
-> commit to them contractually, including an annual restoration test with results shared on request.
+> - The **SOC 2 Type II report**, available under NDA, together with a **bridge letter** covering the
+>   period since the examination window.
+> - The platform's **hosting region**: [Steven to supply].
+> - A factual description of the **backup posture**: [Steven to supply].
+>
+> If a contractually committed RTO and RPO is a requirement for this engagement, we're glad to scope
+> that as a separate conversation with our engineering lead rather than assert figures that aren't yet
+> attested.
 
-Those figures are derived from the architecture described in our own documents — daily-or-better
-vendor backups, no self-hosted infrastructure, and the vendor-redundancy grading in the Third Party
-Management Policy. They are **proposed targets requiring Vitalii's sign-off**, not measured results.
+Steven is supplying the hosting region and backup-posture wording. **Do not fill those two blanks by
+inference** — they are the exact fields that produced the last round of corrections.
 
-### Option B — if Dmitri would rather not commit numbers mid-review
+### Note on the SOC 2 and our own "no certifications" answer
 
-> Formal RTO/RPO targets are being defined as part of the current revision of our BCDR plan. We
-> expect to share committed figures by [date] and are happy to make them a contractual schedule.
+The Quid questionnaire answered **"No"** to industry-specific certifications, which was correct for
+**Martal Services & Consulting Ltd.** The SOC 2 belongs to **Landbase**, the platform subprocessor.
+Attribute it explicitly to Landbase in the reply. Presenting it loosely as "our SOC 2" hands Quid a
+fourth inconsistency to chase after they have already found three.
 
 ---
 
