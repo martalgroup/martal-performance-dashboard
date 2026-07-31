@@ -41,8 +41,9 @@ Our **UK GDPR Compliance Policy (June 2025), §2.2–2.3** states that the data 
 > professional/firmographic context. This is B2B business-contact data only. We do not process
 > special-category data, consumer data, financial account data, or credentials.
 >
-> Data categories, lawful basis, retention, and deletion are governed by our UK GDPR Compliance
-> Policy and Data Processing Policy, and we are ready to execute a DPA covering this processing.
+> We do not access Quid systems, and we do not receive or work with Quid-supplied data. Data
+> categories, lawful basis, retention, and deletion are governed by our UK GDPR Compliance Policy and
+> Data Processing Policy, and we're glad to reflect those commitments in the MSA.
 
 ### Platforms this data passes through
 
@@ -87,31 +88,58 @@ the backup sentence is not.
 - **Hosting region: North America** (all Landbase hosting regions), confirmed by Edd 31 July 2026.
 - **No DPA in place between Martal and Landbase.** Being worked in parallel.
 
-### DPA flow-down — a live contractual risk, not a paperwork detail
+### DPA — the position, given Martal has no DPA and touches no Quid data
 
-Our draft answer offers that we are "ready to execute a DPA." Steven's warning is that executing a
-DPA with Quid puts Martal on the hook to **flow equivalent terms down to subprocessors**, and
-Landbase is one of those. There is currently no paper between Martal and Landbase to flow anything
-down to.
+**Quid asked for this on 13 July** (Harvey Rañola: "Our team is also looking for an MSA, Data
+Processing Agreement, and Terms of Service"). It has been open for over two weeks and Vertice is
+running procurement, so it is a gating item, not a nice-to-have.
 
-Two actions, both before signature rather than after:
+Two facts confirmed by Edd, 31 July 2026:
 
-1. **Landbase paper.** A Martal–Landbase DPA needs to exist, or the Quid DPA creates an obligation we
-   are in breach of on day one. Steven and Ajay own the Landbase side of this.
-2. **Review existing client DPAs.** Steven flags that our current client DPAs may already commit us
-   to subprocessor flow-down terms we have not been meeting. That exposure predates Quid and is
-   worth knowing about independently of this deal. **[OWNER TBD — Noam is out of the workflow on
-   this deal, so this needs assigning before it falls through the gap.]**
+- **Martal has no DPA at all.** Not with Landbase, and no executed instrument of its own.
+- **Martal does not work in Quid's tools and does not use Quid's data.** No access to Quid systems,
+  and no Quid-supplied data received. Martal sources the prospect data itself.
+
+That second fact is the load-bearing one, and it changes which instrument is actually correct. A
+controller-to-processor DPA describes a client handing its data to a vendor to process on
+instructions. That is not what happens here. Nothing of Quid's comes to us. The personal data in play
+is third-party business-contact data that **Martal sources and determines the use of**, which points
+to Martal as an **independent controller** for that data rather than Quid's processor.
+
+Our own **UK GDPR Compliance Policy §2.0** already supports this framing, referring to "the Martal
+Data Controller" as the reference point for case-by-case processing questions.
+
+**Recommended position:** say plainly that we hold no Quid data, explain the controller framing, and
+offer data-protection commitments in the MSA rather than asserting a processor relationship that does
+not exist. If Quid's legal still requires a DPA, sign one, but on an independent-controller or
+controller-to-controller basis rather than controller-to-processor. **Do not offer a
+controller-to-processor DPA with subprocessor flow-down**, which is the specific thing Steven warned
+about and the thing we cannot currently honour.
+
+**This is a legal position, not a sales one. [OWNER TBD — Noam is out of the workflow on this deal.]**
+It needs a named owner before it goes to Quid. The framing above is defensible and grounded in our own
+policy, but the controller/processor line in outbound lead generation is genuinely contested: the
+counter-argument is that outreach conducted in Quid's name, to an ICP Quid defines, with messaging Quid
+approves, gives Quid a controller role. Expect Quid's team to make that argument.
+
+### The Landbase DPA is required regardless of what Quid signs
+
+Worth being explicit, because it is easy to draw the wrong conclusion from the above: **if Martal is
+the controller of the prospect data, and Landbase processes that data on Martal's behalf, GDPR Article
+28 requires a written contract between them.** The Landbase DPA is not contingent on Quid asking for
+one. It is a standing obligation Martal has today, across every client campaign touching EU or UK
+personal data, and Steven has independently said it needs doing.
+
+So Steven's "that'll need paper between us" holds whether or not the Quid DPA happens. It just is not
+Quid's problem to solve.
 
 Related: the TransferMate due-diligence response (#17, June 2026) states "**DPAs are in place with
-every vendor processing personal data.**" With no Landbase DPA, that statement was not accurate when
-made. Add it to the list of items needing correction.
+every vendor processing personal data.**" With no Landbase DPA and no Martal DPA at all, that
+statement was not accurate when made. Add it to the list of items needing correction.
 
-**[CONFIRM] — legal characterisation.** Whether Martal is processor, independent controller, or
-joint controller differs between (a) target lists Quid supplies to us and (b) prospect data we
-source ourselves. Quid's next question will almost certainly be this one. Whoever holds legal on this
-deal should settle the position before we answer, so the questionnaire and the DPA don't contradict
-each other. **[OWNER TBD — Noam is out of the workflow on this deal.]**
+Also still open: whether the **MSA and Terms of Service** Harvey requested on 13 July were ever sent.
+That is a separate unanswered ask from the security questionnaire and should be checked before chasing
+a signature.
 
 ---
 
