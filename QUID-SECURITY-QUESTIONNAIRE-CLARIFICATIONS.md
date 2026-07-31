@@ -88,10 +88,11 @@ down to.
 Two actions, both before signature rather than after:
 
 1. **Landbase paper.** A Martal–Landbase DPA needs to exist, or the Quid DPA creates an obligation we
-   are in breach of on day one.
-2. **Noam to review existing DPAs.** Steven flags that our current client DPAs may already commit us
+   are in breach of on day one. Steven and Ajay own the Landbase side of this.
+2. **Review existing client DPAs.** Steven flags that our current client DPAs may already commit us
    to subprocessor flow-down terms we have not been meeting. That exposure predates Quid and is
-   worth knowing about independently of this deal.
+   worth knowing about independently of this deal. **[OWNER TBD — Noam is out of the workflow on
+   this deal, so this needs assigning before it falls through the gap.]**
 
 Related: the TransferMate due-diligence response (#17, June 2026) states "**DPAs are in place with
 every vendor processing personal data.**" With no Landbase DPA, that statement was not accurate when
@@ -99,9 +100,9 @@ made. Add it to the list of items needing correction.
 
 **[CONFIRM] — legal characterisation.** Whether Martal is processor, independent controller, or
 joint controller differs between (a) target lists Quid supplies to us and (b) prospect data we
-source ourselves. Quid's next question will almost certainly be this one. Noam owns the DPA
-templates and should settle the position before we answer, so the questionnaire and the DPA don't
-contradict each other.
+source ourselves. Quid's next question will almost certainly be this one. Whoever holds legal on this
+deal should settle the position before we answer, so the questionnaire and the DPA don't contradict
+each other. **[OWNER TBD — Noam is out of the workflow on this deal.]**
 
 ---
 
