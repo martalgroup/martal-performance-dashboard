@@ -54,28 +54,37 @@ recording. Do not send the earlier list.
 
 | Function | Platform | Hosting / region |
 |---|---|---|
-| Campaign execution: contact data, sequencing, enrichment, email validation, workflow automation | **Landbase** | **[CONFIRM]** |
+| Campaign execution: contact data, sequencing, enrichment, email validation, workflow automation | **Landbase** | North America |
 | Email, files, collaboration | Google Workspace | EU (Ireland, Netherlands) / US |
 | Outreach mailboxes | Google Workspace, Microsoft 365 | EU / US |
 | SMTP / delivery | Mailgun | EU / US |
 | Mailbox warmup / deliverability | Warmy | US |
-| Call recording — platform / outreach calls | Landbase | **[CONFIRM]** |
+| Call recording — platform / outreach calls | Landbase | North America |
 | Call recording — weekly client meetings | Fireflies | US |
 | Internal comms | Slack | US |
 
 **Our CRM is internal and does not touch client campaign data.** It is not a subprocessor for this
 engagement and should not appear in the answer to Quid.
 
-Per our TransferMate due-diligence response (#6, June 2026): data resides primarily in the **EU
-(Ireland, Netherlands) and the US** depending on platform; backups stay within the same cloud
-provider regions; nothing is stored on-premises. Encryption: **TLS 1.2/1.3** in transit, **AES-256**
-at rest.
+Landbase hosting region confirmed by Edd, 31 July 2026: **all Landbase hosting regions are North
+America.**
+
+Because Landbase carries the large majority of prospect data, the residency summary should lead with
+North America rather than the EU. The earlier "primarily EU (Ireland, Netherlands) and US" phrasing
+came from the TransferMate response (#6) and described the collaboration and mail layer, not campaign
+execution. Corrected framing: **campaign data is hosted in North America; collaboration and mail
+infrastructure spans EU (Ireland, Netherlands) and US regions.** Backups stay within the same cloud
+provider regions, nothing is stored on-premises, encryption is **TLS 1.2/1.3** in transit and
+**AES-256** at rest.
+
+**Still outstanding from Steven: the backup-posture description.** The hosting region is now resolved;
+the backup sentence is not.
 
 **Landbase status, per Steven Steffen, 31 July 2026:**
 
 - **SOC 2 Type II, Security category only**, examination period January to March 2026. Available
   under NDA with a bridge letter for the period since. Availability was not in scope.
-- **Hosting region: [Steven to supply].** Do not infer it.
+- **Hosting region: North America** (all Landbase hosting regions), confirmed by Edd 31 July 2026.
 - **No DPA in place between Martal and Landbase.** Being worked in parallel.
 
 ### DPA flow-down — a live contractual risk, not a paperwork detail
@@ -217,15 +226,16 @@ supportable.
 >
 > - The **SOC 2 Type II report**, available under NDA, together with a **bridge letter** covering the
 >   period since the examination window.
-> - The platform's **hosting region**: [Steven to supply].
+> - The platform's **hosting region**: all Landbase hosting regions are in **North America**.
 > - A factual description of the **backup posture**: [Steven to supply].
 >
 > If a contractually committed RTO and RPO is a requirement for this engagement, we're glad to scope
 > that as a separate conversation with our engineering lead rather than assert figures that aren't yet
 > attested.
 
-Steven is supplying the hosting region and backup-posture wording. **Do not fill those two blanks by
-inference** — they are the exact fields that produced the last round of corrections.
+The hosting region is now confirmed as North America. **The backup-posture sentence is still
+outstanding from Steven and should not be filled by inference** — that field is the kind that produced
+the last round of corrections.
 
 ### Note on the SOC 2 and our own "no certifications" answer
 
